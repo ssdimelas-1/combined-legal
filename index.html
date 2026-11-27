@@ -3,25 +3,148 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Combined</title>
-  <meta name="description" content="Combined is a private net-worth tracker for iPhone.">
+  <title>Combined — Private stocks &amp; crypto net worth</title>
+  <meta name="description" content="Your whole net worth in one calm screen. Stocks and crypto together, live prices including after hours, and a private mode that hides every number. No account, no tracking.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
+  <!--
+    Placeholders to swap after launch:
+    - App Store button: replace the Coming soon control with the official
+      badge (download-on-the-app-store-white.svg on this dark page) and link
+      to https://apps.apple.com/app/id6834628098 once Apple approves Combined.
+    - Custom domain is not registered yet (getcombined.app / getcombined.eu).
+    - Hero uses the official App Store Combined-tab screenshot (demo book only)
+      composited into Apple's official iPhone 17 Pro Max Deep Blue product bezel.
+  -->
 </head>
 <body>
-  <header>
-    <div class="mark">COMBINED</div>
-    <p class="tag">A private net-worth tracker for iPhone. Stocks and crypto, on your device.</p>
-    <nav>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="support.html">Support</a>
-    </nav>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="mark">COMBINED</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#privacy">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
   </header>
+
   <main>
-    <p>Combined has no sign-up and no servers of its own. Your holdings stay on your iPhone, encrypted, and, if you use iCloud, in your own private iCloud.</p>
-    <p>Questions? See <a href="support.html">Support</a> or read the <a href="privacy.html">Privacy Policy</a>.</p>
+    <section class="hero">
+      <div class="wrap hero-copy">
+        <h1>Your net worth, in one private place.</h1>
+        <p class="lede">Stocks and crypto together. Live prices, including after hours. No account, no tracking, nothing leaving your iPhone.</p>
+        <div class="cta-row">
+          <span class="btn" role="link" aria-disabled="true">Coming soon on the App Store</span>
+          <p class="cta-note"><strong>Placeholder.</strong> The download link will be added when Apple approves Combined. It is in review now.</p>
+        </div>
+      </div>
+      <figure class="device">
+        <picture>
+          <source type="image/webp" srcset="screenshots/combined-tab.webp">
+          <img src="screenshots/combined-tab.png" width="1470" height="3000" alt="The Combined tab in Combined, shown on an iPhone 17 Pro Max, with a demo portfolio of well-known stocks and crypto. Total € 7.297,58.">
+        </picture>
+        <p class="device-caption">Demo data</p>
+      </figure>
+    </section>
+
+    <section class="privacy-band" id="privacy">
+      <div class="wrap">
+        <p class="section-head">Privacy</p>
+        <h2>Your book stays on your iPhone.</h2>
+        <p>No sign-up and no servers of ours. Holdings are encrypted with AES-256 on your device, and optionally in your own private iCloud. Price lookups send only ticker symbols, never amounts. The App Store listing is set to Data Not Collected. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <p class="section-head">Features</p>
+        <div class="features">
+          <article class="feature">
+            <h3>Stocks and crypto, together</h3>
+            <p>One net worth for the shares and coins you hold, with a live 24-hour move.</p>
+          </article>
+          <article class="feature">
+            <h3>Live after hours</h3>
+            <p>Prices keep moving in pre-market and after hours. This is free for everyone.</p>
+          </article>
+          <article class="feature">
+            <h3>Private mode</h3>
+            <p>Flip your iPhone face down, or hold your net worth, and every amount becomes € ••••.</p>
+          </article>
+          <article class="feature">
+            <h3>Encrypted iCloud sync</h3>
+            <p>Optional sync to your own private iCloud, with a key only your devices hold.</p>
+          </article>
+          <article class="feature">
+            <h3>No account. Data not collected.</h3>
+            <p>No sign-up, no servers of ours, no ads, no analytics. Your book stays on your iPhone.</p>
+          </article>
+          <article class="feature">
+            <h3>Home Screen widget</h3>
+            <p>A Premium widget shows your 24-hour move, not your total, right on the Home Screen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <p class="section-head">Pricing</p>
+        <div class="plans">
+          <article class="plan">
+            <h3>Free</h3>
+            <p class="price"><b>Free to download</b></p>
+            <ul>
+              <li>Net worth across stocks and crypto</li>
+              <li>Live prices, including after hours</li>
+              <li>Up to 3 stocks and 3 crypto</li>
+              <li>Private mode with flip-to-hide</li>
+              <li>Face ID lock</li>
+              <li>Encrypted iCloud sync</li>
+            </ul>
+          </article>
+          <article class="plan featured">
+            <h3>Premium</h3>
+            <p class="price"><b>€3.49</b> a month or <b>€29.99</b> a year, with a 7-day free trial on the yearly plan</p>
+            <p class="plan-lead">All Free features, plus:</p>
+            <ul>
+              <li>Unlimited stocks and crypto</li>
+              <li>48-hour chart, plus Stock, Candles and Squares styles</li>
+              <li>Custom app icons</li>
+              <li>Home Screen widget with your 24-hour move</li>
+              <li>Big move alerts when a holding jumps or drops</li>
+            </ul>
+          </article>
+        </div>
+        <p class="fineprint">The yearly plan starts with a 7-day free trial for new subscribers and converts to a paid yearly subscription unless cancelled at least 24 hours before the trial ends. Payment is charged to your Apple Account. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel any time in your Apple Account settings. Prices may appear as the local equivalent in your country. <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact-block">
+        <p class="section-head">Contact</p>
+        <h2>We’re happy to help.</h2>
+        <p>We cannot see your portfolio — Combined has no account and no servers of its own.</p>
+        <a class="contact-email" href="mailto:stef.dimelas+combined@mail.grokbot.com">stef.dimelas+combined@mail.grokbot.com</a>
+      </div>
+    </section>
   </main>
+
   <footer>
-    Stefanos Dimelas · Netherlands
+    <div class="wrap">
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a>
+      </nav>
+      <p class="disclaimer">Combined is a tracking tool, not financial advice. Prices come from third parties and may be delayed. The figures on this page are demo numbers, not a real portfolio. Combined is not yet available on the App Store.</p>
+    </div>
   </footer>
 </body>
 </html>
