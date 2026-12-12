@@ -565,3 +565,19 @@ footer a:hover { color: var(--ink-soft); }
   }
   .disclaimer { font-size: 0.75rem; }
 }
+
+/* Official App Store badge (replaces the Coming soon button) */
+.app-store-badge {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 10px;
+}
+.app-store-badge img {
+  width: 180px;
+  height: auto;
+}
+.app-store-badge:hover { opacity: 0.88; }
+.app-store-badge:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
